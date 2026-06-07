@@ -1,0 +1,7 @@
+Issue: TimeoutException
+
+Recommended Fix:
+Increase wait timeout and verify page load condition.
+
+Example:
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
