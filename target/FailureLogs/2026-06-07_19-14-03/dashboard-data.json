@@ -1,0 +1,69 @@
+{
+  "summary" : {
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  },
+  "topFailedTests" : [ {
+    "testName" : null,
+    "className" : "awesomecucumber.runners.MyTestNGRunnerTest",
+    "methodName" : "runScenario",
+    "exceptionType" : "TimeoutException",
+    "category" : "SYNCHRONIZATION_ISSUE",
+    "confidence" : 0.95,
+    "timestamp" : "2026-06-07T19:14:29.322046"
+  } ],
+  "historicalTrend" : [ {
+    "runName" : "01 Jun 26",
+    "totalFailures" : 4
+  }, {
+    "runName" : "02 Jun 26",
+    "totalFailures" : 6
+  }, {
+    "runName" : "03 Jun 26",
+    "totalFailures" : 3
+  }, {
+    "runName" : "04 Jun 26",
+    "totalFailures" : 8
+  }, {
+    "runName" : "05 Jun 26",
+    "totalFailures" : 5
+  }, {
+    "runName" : "06 Jun 26",
+    "totalFailures" : 7
+  }, {
+    "runName" : "07 Jun 26",
+    "totalFailures" : 26
+  } ],
+  "aiAnalysis" : {
+    "overallRootCause" : "The automation script attempted to interact with an element that was not present on the page within the specified timeout period.",
+    "topExceptionType" : "TimeoutException",
+    "topCategory" : "SYNCHRONIZATION_ISSUE",
+    "recommendations" : [ {
+      "category" : "Element Locators",
+      "rootCause" : "The CSS selector used to locate the element is incorrect or outdated, leading to a `NoSuchElementException`.",
+      "suggestedFix" : "Verify and update the CSS selector in the `CheckoutPage.java` file. Ensure that the selector accurately matches the current state of the web page elements.",
+      "confidence" : 0.95,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    }, {
+      "category" : "Wait Strategies",
+      "rootCause" : "The wait strategy might be too strict or not aggressive enough, causing the script to fail when elements are present but not immediately visible.",
+      "suggestedFix" : "Consider using a more flexible wait strategy that includes both presence and visibility checks. For example, use `WebDriverWait` with `ExpectedConditions.presenceOfElementLocated()` followed by `ExpectedConditions.visibilityOfElementLocated()`. Adjust the timeout and polling intervals based on the application's responsiveness.",
+      "confidence" : 0.85,
+      "autoFixSafe" : true,
+      "riskLevel" : "LOW"
+    }, {
+      "category" : "Page Load Time",
+      "rootCause" : "The page might be taking longer to load than expected, causing elements to not be available within the specified timeout.",
+      "suggestedFix" : "Optimize the page loading process by reducing unnecessary JavaScript execution or improving server performance. Consider implementing lazy loading for non-critical resources.",
+      "confidence" : 0.75,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    } ]
+  }
+}

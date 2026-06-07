@@ -1,0 +1,17 @@
+{
+  "totalFailures" : 6,
+  "exceptionCount" : {
+    "NoSuchElementException" : 2,
+    "StaleElementReferenceException" : 1,
+    "AssertionError" : 1,
+    "ElementClickInterceptedException" : 1,
+    "TimeoutException" : 1
+  },
+  "categoryCount" : {
+    "LOCATOR_ISSUE" : 2,
+    "DOM_REFRESH_ISSUE" : 1,
+    "ASSERTION_OR_TEST_DATA_ISSUE" : 1,
+    "CLICK_INTERCEPTION_ISSUE" : 1,
+    "SYNCHRONIZATION_ISSUE" : 1
+  }
+}

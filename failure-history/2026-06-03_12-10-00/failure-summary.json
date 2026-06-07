@@ -1,0 +1,13 @@
+{
+  "totalFailures" : 3,
+  "exceptionCount" : {
+    "NoSuchElementException" : 1,
+    "StaleElementReferenceException" : 1,
+    "AssertionError" : 1
+  },
+  "categoryCount" : {
+    "LOCATOR_ISSUE" : 1,
+    "DOM_REFRESH_ISSUE" : 1,
+    "ASSERTION_OR_TEST_DATA_ISSUE" : 1
+  }
+}

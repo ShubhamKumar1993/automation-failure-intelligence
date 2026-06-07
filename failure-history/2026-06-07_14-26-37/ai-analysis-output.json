@@ -1,0 +1,15 @@
+{
+  "overallRootCause": "The automation script attempted to interact with an element that was not present on the page within the specified timeout period.",
+  "topExceptionType": "TimeoutException",
+  "topCategory": "SYNCHRONIZATION_ISSUE",
+  "recommendations": [
+    {
+      "category": "SYNCHRONIZATION_ISSUE",
+      "rootCause": "The script was waiting for an element to be visible, but it never appeared within the timeout period.",
+      "suggestedFix": "Increase the wait time or use more specific locators to ensure the element is found before attempting interaction. Consider using explicit waits with a larger timeout value or refining the locator strategy.",
+      "confidence": 0.95,
+      "autoFixSafe": false,
+      "riskLevel": "MEDIUM"
+    }
+  ]
+}

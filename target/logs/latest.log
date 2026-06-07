@@ -1,0 +1,12 @@
+2026-06-07 15:56:45 [TestNG-PoolService-2] INFO  Starting Scenario: using default payment option
+2026-06-07 15:56:45 [TestNG-PoolService-0] INFO  Starting Scenario: Add one quantity from Store
+2026-06-07 15:56:45 [TestNG-PoolService-1] INFO  Starting Scenario: Add one quantity from Store
+2026-06-07 19:14:04 [TestNG-PoolService-2] INFO  Starting Scenario: using default payment option
+2026-06-07 19:14:04 [TestNG-PoolService-0] INFO  Starting Scenario: Add one quantity from Store
+2026-06-07 19:14:04 [TestNG-PoolService-1] INFO  Starting Scenario: Add one quantity from Store
+2026-06-07 19:22:39 [TestNG-PoolService-1] INFO  Starting Scenario: Add one quantity from Store
+2026-06-07 19:22:39 [TestNG-PoolService-0] INFO  Starting Scenario: Add one quantity from Store
+2026-06-07 19:22:39 [TestNG-PoolService-2] INFO  Starting Scenario: using default payment option
+2026-06-07 19:45:34 [TestNG-PoolService-2] INFO  Starting Scenario: using default payment option
+2026-06-07 19:45:34 [TestNG-PoolService-1] INFO  Starting Scenario: Add one quantity from Store
+2026-06-07 19:45:34 [TestNG-PoolService-0] INFO  Starting Scenario: Add one quantity from Store

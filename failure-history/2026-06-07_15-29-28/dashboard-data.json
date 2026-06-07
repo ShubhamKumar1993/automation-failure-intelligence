@@ -1,0 +1,93 @@
+{
+  "summary" : {
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "NoSuchWindowException" : 1
+    },
+    "categoryCount" : {
+      "UNKNOWN" : 1
+    }
+  },
+  "topFailedTests" : [ {
+    "testName" : null,
+    "className" : "awesomecucumber.runners.MyTestNGRunnerTest",
+    "methodName" : "runScenario",
+    "exceptionType" : "NoSuchWindowException",
+    "category" : "UNKNOWN",
+    "confidence" : 0.3,
+    "timestamp" : "2026-06-07T15:29:53.213776"
+  } ],
+  "historicalTrend" : [ {
+    "runName" : "2026-06-07_14-26-37",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  }, {
+    "runName" : "2026-06-07_14-47-10",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  }, {
+    "runName" : "2026-06-07_15-09-24",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "NoSuchSessionException" : 1
+    },
+    "categoryCount" : {
+      "UNKNOWN" : 1
+    }
+  }, {
+    "runName" : "2026-06-07_15-19-19",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  }, {
+    "runName" : "2026-06-07_15-29-28",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "NoSuchWindowException" : 1
+    },
+    "categoryCount" : {
+      "UNKNOWN" : 1
+    }
+  } ],
+  "aiAnalysis" : {
+    "overallRootCause" : "The target window was already closed before the automation attempt could complete.",
+    "topExceptionType" : "NoSuchWindowException",
+    "topCategory" : "UNKNOWN",
+    "recommendations" : [ {
+      "category" : "Session Management",
+      "rootCause" : "The session might have been terminated unexpectedly, leading to a closed target window.",
+      "suggestedFix" : "Ensure that the session is properly managed throughout the test. Implement retry logic for operations that depend on an open window and handle exceptions gracefully by checking if the window is still open before performing actions.",
+      "confidence" : 0.8,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    }, {
+      "category" : "Driver Stability",
+      "rootCause" : "The driver might be unstable or outdated, causing it to lose the session unexpectedly.",
+      "suggestedFix" : "Update the ChromeDriver to a version that is compatible with the current browser version. Ensure that the driver and browser are synchronized to avoid such issues.",
+      "confidence" : 0.7,
+      "autoFixSafe" : true,
+      "riskLevel" : "MEDIUM"
+    }, {
+      "category" : "Test Logic",
+      "rootCause" : "The test logic might be flawed, leading to premature termination of the session.",
+      "suggestedFix" : "Review and refactor the test logic to ensure that it handles window management correctly. Use explicit waits or other synchronization mechanisms to wait for elements before performing actions.",
+      "confidence" : 0.6,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    } ]
+  }
+}

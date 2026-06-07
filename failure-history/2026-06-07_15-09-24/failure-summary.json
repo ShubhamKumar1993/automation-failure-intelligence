@@ -1,0 +1,9 @@
+{
+  "totalFailures" : 1,
+  "exceptionCount" : {
+    "NoSuchSessionException" : 1
+  },
+  "categoryCount" : {
+    "UNKNOWN" : 1
+  }
+}

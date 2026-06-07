@@ -1,0 +1,55 @@
+{
+  "summary" : {
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  },
+  "topFailedTests" : [ {
+    "testName" : null,
+    "className" : "awesomecucumber.runners.MyTestNGRunnerTest",
+    "methodName" : "runScenario",
+    "exceptionType" : "TimeoutException",
+    "category" : "SYNCHRONIZATION_ISSUE",
+    "confidence" : 0.95,
+    "timestamp" : "2026-06-07T19:23:14.155871"
+  } ],
+  "historicalTrend" : [ {
+    "runName" : "01 Jun 26",
+    "totalFailures" : 4
+  }, {
+    "runName" : "02 Jun 26",
+    "totalFailures" : 6
+  }, {
+    "runName" : "03 Jun 26",
+    "totalFailures" : 3
+  }, {
+    "runName" : "04 Jun 26",
+    "totalFailures" : 8
+  }, {
+    "runName" : "05 Jun 26",
+    "totalFailures" : 5
+  }, {
+    "runName" : "06 Jun 26",
+    "totalFailures" : 7
+  }, {
+    "runName" : "07 Jun 26",
+    "totalFailures" : 27
+  } ],
+  "aiAnalysis" : {
+    "overallRootCause" : "The test encountered a synchronization issue due to a timeout while waiting for an element to be visible.",
+    "topExceptionType" : "TimeoutException",
+    "topCategory" : "SYNCHRONIZATION_ISSUE",
+    "recommendations" : [ {
+      "category" : "SYNCHRONIZATION_ISSUE",
+      "rootCause" : "The test waited for the 'billing_first_name' element to be visible, but it was not found within the specified timeout period.",
+      "suggestedFix" : "Increase the wait time or refine the locator strategy to ensure the element is correctly identified and located. Consider using explicit waits with more precise conditions.",
+      "confidence" : 0.95,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    } ]
+  }
+}

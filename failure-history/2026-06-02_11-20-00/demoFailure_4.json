@@ -1,0 +1,16 @@
+{
+  "testName" : "BasketTest",
+  "className" : "demo.tests.BasketTest",
+  "methodName" : "goToBasket",
+  "exceptionType" : "ElementClickInterceptedException",
+  "exceptionMessage" : "Demo failure generated for dashboard presentation.",
+  "stackTrace" : "Demo stack trace for ElementClickInterceptedException",
+  "browser" : "chrome",
+  "environment" : "stage",
+  "reportPath" : "demo-report.html",
+  "screenshotPath" : "demo-screenshot.png",
+  "timestamp" : "2026-06-02_11-20-00",
+  "category" : "CLICK_INTERCEPTION_ISSUE",
+  "confidence" : 0.9,
+  "classificationSource" : "DEMO_RULE_ENGINE"
+}

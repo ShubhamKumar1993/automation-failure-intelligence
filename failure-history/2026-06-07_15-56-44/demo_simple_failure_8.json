@@ -1,0 +1,16 @@
+{
+  "testName" : "GridTest",
+  "className" : "demo.tests.GridTest",
+  "methodName" : "startSession",
+  "exceptionType" : "WebDriverException",
+  "exceptionMessage" : "Demo WebDriverException generated for dashboard presentation.",
+  "stackTrace" : "Demo stack trace for WebDriverException",
+  "browser" : "chrome",
+  "environment" : "stage",
+  "reportPath" : "demo-extent-report.html",
+  "screenshotPath" : "demo-screenshot.png",
+  "timestamp" : "2026-06-07T15:56:58.663071",
+  "category" : "WEBDRIVER_GENERAL_ISSUE",
+  "confidence" : 0.9,
+  "classificationSource" : "DEMO_RULE_ENGINE"
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AutomationSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="failureintelligence.FailureListener"/>
+  </listeners>
+  <test thread-count="5" name="RegressionTests(failed)" verbose="0">
+    <classes>
+      <class name="awesomecucumber.runners.MyTestNGRunnerTest">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="runScenario" invocation-numbers="2"/>
+          <include name="tearDownClass"/>
+        </methods>
+      </class> <!-- awesomecucumber.runners.MyTestNGRunnerTest -->
+    </classes>
+  </test> <!-- RegressionTests(failed) -->
+</suite> <!-- Failed suite [AutomationSuite] -->

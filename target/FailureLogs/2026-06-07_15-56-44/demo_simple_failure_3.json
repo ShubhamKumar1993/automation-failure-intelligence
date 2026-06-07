@@ -1,0 +1,16 @@
+{
+  "testName" : "CheckoutTest",
+  "className" : "demo.tests.CheckoutTest",
+  "methodName" : "placeOrder",
+  "exceptionType" : "StaleElementReferenceException",
+  "exceptionMessage" : "Demo StaleElementReferenceException generated for dashboard presentation.",
+  "stackTrace" : "Demo stack trace for StaleElementReferenceException",
+  "browser" : "chrome",
+  "environment" : "stage",
+  "reportPath" : "demo-extent-report.html",
+  "screenshotPath" : "demo-screenshot.png",
+  "timestamp" : "2026-06-07T15:56:58.663042",
+  "category" : "DOM_REFRESH_ISSUE",
+  "confidence" : 0.9,
+  "classificationSource" : "DEMO_RULE_ENGINE"
+}

@@ -1,0 +1,158 @@
+{
+  "summary" : {
+    "totalFailures" : 8,
+    "exceptionCount" : {
+      "NoSuchElementException" : 1,
+      "TimeoutException" : 1,
+      "StaleElementReferenceException" : 1,
+      "ElementClickInterceptedException" : 1,
+      "ElementNotInteractableException" : 1,
+      "SessionNotCreatedException" : 1,
+      "AssertionError" : 1,
+      "WebDriverException" : 1
+    },
+    "categoryCount" : {
+      "LOCATOR_ISSUE" : 1,
+      "SYNCHRONIZATION_ISSUE" : 1,
+      "DOM_REFRESH_ISSUE" : 1,
+      "CLICK_INTERCEPTION_ISSUE" : 1,
+      "ELEMENT_NOT_READY" : 1,
+      "BROWSER_DRIVER_COMPATIBILITY" : 1,
+      "ASSERTION_OR_TEST_DATA_ISSUE" : 1,
+      "WEBDRIVER_GENERAL_ISSUE" : 1
+    }
+  },
+  "topFailedTests" : [ {
+    "testName" : "BrowserTest",
+    "className" : "demo.tests.BrowserTest",
+    "methodName" : "launchBrowser",
+    "exceptionType" : "SessionNotCreatedException",
+    "category" : "BROWSER_DRIVER_COMPATIBILITY",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663061"
+  }, {
+    "testName" : "ApiTest",
+    "className" : "demo.tests.ApiTest",
+    "methodName" : "verifyStatusCode",
+    "exceptionType" : "AssertionError",
+    "category" : "ASSERTION_OR_TEST_DATA_ISSUE",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663066"
+  }, {
+    "testName" : null,
+    "className" : "awesomecucumber.runners.MyTestNGRunnerTest",
+    "methodName" : "runScenario",
+    "exceptionType" : "NoSuchSessionException",
+    "category" : "UNKNOWN",
+    "confidence" : 0.3,
+    "timestamp" : "2026-06-07T15:56:56.936875"
+  }, {
+    "testName" : "LoginTest",
+    "className" : "demo.tests.LoginTest",
+    "methodName" : "verifyLogin",
+    "exceptionType" : "NoSuchElementException",
+    "category" : "LOCATOR_ISSUE",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663016"
+  }, {
+    "testName" : "CartTest",
+    "className" : "demo.tests.CartTest",
+    "methodName" : "addToCart",
+    "exceptionType" : "TimeoutException",
+    "category" : "SYNCHRONIZATION_ISSUE",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663035"
+  }, {
+    "testName" : "CheckoutTest",
+    "className" : "demo.tests.CheckoutTest",
+    "methodName" : "placeOrder",
+    "exceptionType" : "StaleElementReferenceException",
+    "category" : "DOM_REFRESH_ISSUE",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663042"
+  }, {
+    "testName" : "GridTest",
+    "className" : "demo.tests.GridTest",
+    "methodName" : "startSession",
+    "exceptionType" : "WebDriverException",
+    "category" : "WEBDRIVER_GENERAL_ISSUE",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663071"
+  }, {
+    "testName" : "PaymentTest",
+    "className" : "demo.tests.PaymentTest",
+    "methodName" : "payNow",
+    "exceptionType" : "ElementClickInterceptedException",
+    "category" : "CLICK_INTERCEPTION_ISSUE",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663049"
+  }, {
+    "testName" : "SearchTest",
+    "className" : "demo.tests.SearchTest",
+    "methodName" : "searchProduct",
+    "exceptionType" : "ElementNotInteractableException",
+    "category" : "ELEMENT_NOT_READY",
+    "confidence" : 0.9,
+    "timestamp" : "2026-06-07T15:56:58.663055"
+  } ],
+  "historicalTrend" : [ {
+    "runName" : "01 Jun 26",
+    "totalFailures" : 4
+  }, {
+    "runName" : "02 Jun 26",
+    "totalFailures" : 6
+  }, {
+    "runName" : "03 Jun 26",
+    "totalFailures" : 3
+  }, {
+    "runName" : "04 Jun 26",
+    "totalFailures" : 8
+  }, {
+    "runName" : "05 Jun 26",
+    "totalFailures" : 5
+  }, {
+    "runName" : "07 Jun 26",
+    "totalFailures" : 14
+  } ],
+  "aiAnalysis" : {
+    "overallRootCause" : "Demo analysis shows mixed automation failures caused by locator issues, synchronization gaps, DOM refresh, browser compatibility, and assertion mismatches.",
+    "topExceptionType" : "TimeoutException",
+    "topCategory" : "SYNCHRONIZATION_ISSUE",
+    "recommendations" : [ {
+      "category" : "LOCATOR_ISSUE",
+      "rootCause" : "Locator is either changed, dynamic, or not available on page.",
+      "suggestedFix" : "Use stable locators like data-testid or improve XPath/CSS strategy.",
+      "confidence" : 0.91,
+      "autoFixSafe" : true,
+      "riskLevel" : "LOW"
+    }, {
+      "category" : "SYNCHRONIZATION_ISSUE",
+      "rootCause" : "Element is not ready before action is performed.",
+      "suggestedFix" : "Use explicit wait with ExpectedConditions.elementToBeClickable or visibilityOfElementLocated.",
+      "confidence" : 0.94,
+      "autoFixSafe" : true,
+      "riskLevel" : "LOW"
+    }, {
+      "category" : "DOM_REFRESH_ISSUE",
+      "rootCause" : "Element reference became stale after DOM update.",
+      "suggestedFix" : "Re-locate element before performing action and avoid storing WebElement for long duration.",
+      "confidence" : 0.89,
+      "autoFixSafe" : true,
+      "riskLevel" : "MEDIUM"
+    }, {
+      "category" : "CLICK_INTERCEPTION_ISSUE",
+      "rootCause" : "Another element like popup, loader, or overlay is blocking the click.",
+      "suggestedFix" : "Wait for overlay to disappear before clicking or scroll element into view.",
+      "confidence" : 0.86,
+      "autoFixSafe" : true,
+      "riskLevel" : "MEDIUM"
+    }, {
+      "category" : "BROWSER_DRIVER_COMPATIBILITY",
+      "rootCause" : "Browser and driver versions are incompatible.",
+      "suggestedFix" : "Use WebDriverManager or update browser/driver versions in Jenkins agents.",
+      "confidence" : 0.92,
+      "autoFixSafe" : false,
+      "riskLevel" : "HIGH"
+    } ]
+  }
+}

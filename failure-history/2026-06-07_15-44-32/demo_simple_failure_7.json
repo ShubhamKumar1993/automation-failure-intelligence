@@ -1,0 +1,16 @@
+{
+  "testName" : "ApiTest",
+  "className" : "demo.tests.ApiTest",
+  "methodName" : "verifyStatusCode",
+  "exceptionType" : "AssertionError",
+  "exceptionMessage" : "Demo AssertionError generated for dashboard presentation.",
+  "stackTrace" : "Demo stack trace for AssertionError",
+  "browser" : "chrome",
+  "environment" : "stage",
+  "reportPath" : "demo-extent-report.html",
+  "screenshotPath" : "demo-screenshot.png",
+  "timestamp" : "2026-06-07T15:44:54.885086",
+  "category" : "ASSERTION_OR_TEST_DATA_ISSUE",
+  "confidence" : 0.9,
+  "classificationSource" : "DEMO_RULE_ENGINE"
+}

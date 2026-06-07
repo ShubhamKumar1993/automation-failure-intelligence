@@ -1,0 +1,47 @@
+You are an expert Selenium/Appium automation failure analyzer.
+
+Analyze the following automation failure data.
+
+Return response ONLY in valid JSON format.
+
+Required JSON format:
+{
+  "overallRootCause": "",
+  "topExceptionType": "",
+  "topCategory": "",
+  "recommendations": [
+    {
+      "category": "",
+      "rootCause": "",
+      "suggestedFix": "",
+      "confidence": 0.0,
+      "autoFixSafe": false,
+      "riskLevel": "LOW/MEDIUM/HIGH"
+    }
+  ]
+}
+
+Failure Summary:
+Total Failures: 1
+Exception Count: {TimeoutException=1}
+Category Count: {SYNCHRONIZATION_ISSUE=1}
+
+Detailed Failures:
+
+--- Failure ---
+Test Name: null
+Class Name: awesomecucumber.runners.MyTestNGRunnerTest
+Method Name: runScenario
+Exception Type: TimeoutException
+Exception Message: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: billing_first_name' (tried for 15 second(s) with 500 milliseconds interval)
+Category: SYNCHRONIZATION_ISSUE
+Rule Confidence: 0.95
+Stack Trace: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: billing_first_name' (tried for 15 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at awesomecucumber.pages.CheckoutPage.enterBillingFirstName(CheckoutPage.java:29)
+	at awesomecucumber.pages.CheckoutPage.setBillingDetails(CheckoutPage.java:83)
+	at awesomecucumber.stepdefinations.CheckoutStepDefinitions.iProvideBillingDetails(CheckoutStepDefinitions.java:23)
+	at ✽.I provide billing details(file:///Users/shubhamkumar/Downloads/cucumberbdd-master/src/test/resources/awesomecucumber/guest_place_an_order.feature:10)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#billing_first_name"}
+  (Session info: chrome=149.0.7

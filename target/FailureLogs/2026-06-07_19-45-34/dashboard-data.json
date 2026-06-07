@@ -1,0 +1,55 @@
+{
+  "summary" : {
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  },
+  "topFailedTests" : [ {
+    "testName" : null,
+    "className" : "awesomecucumber.runners.MyTestNGRunnerTest",
+    "methodName" : "runScenario",
+    "exceptionType" : "TimeoutException",
+    "category" : "SYNCHRONIZATION_ISSUE",
+    "confidence" : 0.95,
+    "timestamp" : "2026-06-07T19:46:14.545597"
+  } ],
+  "historicalTrend" : [ {
+    "runName" : "01 Jun 26",
+    "totalFailures" : 4
+  }, {
+    "runName" : "02 Jun 26",
+    "totalFailures" : 6
+  }, {
+    "runName" : "03 Jun 26",
+    "totalFailures" : 3
+  }, {
+    "runName" : "04 Jun 26",
+    "totalFailures" : 8
+  }, {
+    "runName" : "05 Jun 26",
+    "totalFailures" : 5
+  }, {
+    "runName" : "06 Jun 26",
+    "totalFailures" : 7
+  }, {
+    "runName" : "07 Jun 26",
+    "totalFailures" : 28
+  } ],
+  "aiAnalysis" : {
+    "overallRootCause" : "The test failed due to a synchronization issue where the WebDriver was unable to locate and interact with an expected web element within the specified timeout period.",
+    "topExceptionType" : "TimeoutException",
+    "topCategory" : "SYNCHRONIZATION_ISSUE",
+    "recommendations" : [ {
+      "category" : "SYNCHRONIZATION_ISSUE",
+      "rootCause" : "The WebDriver was unable to locate the element with ID 'billing_first_name' within the specified timeout period.",
+      "suggestedFix" : "Increase the wait time for the element to be visible or use more specific locators to ensure the element is found. Additionally, consider implementing a retry mechanism to handle intermittent failures.",
+      "confidence" : 0.95,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    } ]
+  }
+}

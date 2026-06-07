@@ -1,0 +1,43 @@
+{
+  "summary" : {
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  },
+  "topFailedTests" : [ {
+    "testName" : null,
+    "className" : "awesomecucumber.runners.MyTestNGRunnerTest",
+    "methodName" : "runScenario",
+    "exceptionType" : "TimeoutException",
+    "category" : "SYNCHRONIZATION_ISSUE",
+    "confidence" : 0.95,
+    "timestamp" : "2026-06-07T14:27:14.868135"
+  } ],
+  "historicalTrend" : [ {
+    "runName" : "2026-06-07_14-26-37",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  } ],
+  "aiAnalysis" : {
+    "overallRootCause" : "The automation script attempted to interact with an element that was not present on the page within the specified timeout period.",
+    "topExceptionType" : "TimeoutException",
+    "topCategory" : "SYNCHRONIZATION_ISSUE",
+    "recommendations" : [ {
+      "category" : "SYNCHRONIZATION_ISSUE",
+      "rootCause" : "The script was waiting for an element to be visible, but it never appeared within the timeout period.",
+      "suggestedFix" : "Increase the wait time or use more specific locators to ensure the element is found before attempting interaction. Consider using explicit waits with a larger timeout value or refining the locator strategy.",
+      "confidence" : 0.95,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    } ]
+  }
+}

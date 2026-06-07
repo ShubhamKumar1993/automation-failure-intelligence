@@ -1,0 +1,23 @@
+{
+  "totalFailures" : 8,
+  "exceptionCount" : {
+    "NoSuchElementException" : 1,
+    "TimeoutException" : 1,
+    "StaleElementReferenceException" : 1,
+    "ElementClickInterceptedException" : 1,
+    "ElementNotInteractableException" : 1,
+    "SessionNotCreatedException" : 1,
+    "AssertionError" : 1,
+    "WebDriverException" : 1
+  },
+  "categoryCount" : {
+    "LOCATOR_ISSUE" : 1,
+    "SYNCHRONIZATION_ISSUE" : 1,
+    "DOM_REFRESH_ISSUE" : 1,
+    "CLICK_INTERCEPTION_ISSUE" : 1,
+    "ELEMENT_NOT_READY" : 1,
+    "BROWSER_DRIVER_COMPATIBILITY" : 1,
+    "ASSERTION_OR_TEST_DATA_ISSUE" : 1,
+    "WEBDRIVER_GENERAL_ISSUE" : 1
+  }
+}

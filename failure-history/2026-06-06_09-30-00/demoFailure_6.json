@@ -1,0 +1,16 @@
+{
+  "testName" : "LoginTest",
+  "className" : "demo.tests.LoginTest",
+  "methodName" : "verifyLogin",
+  "exceptionType" : "NoSuchElementException",
+  "exceptionMessage" : "Demo failure generated for dashboard presentation.",
+  "stackTrace" : "Demo stack trace for NoSuchElementException",
+  "browser" : "chrome",
+  "environment" : "stage",
+  "reportPath" : "demo-report.html",
+  "screenshotPath" : "demo-screenshot.png",
+  "timestamp" : "2026-06-06_09-30-00",
+  "category" : "LOCATOR_ISSUE",
+  "confidence" : 0.9,
+  "classificationSource" : "DEMO_RULE_ENGINE"
+}

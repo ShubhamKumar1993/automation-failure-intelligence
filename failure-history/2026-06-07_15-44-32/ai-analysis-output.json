@@ -1,0 +1,41 @@
+{
+  "overallRootCause" : "Demo analysis shows mixed automation failures caused by locator issues, synchronization gaps, DOM refresh, browser compatibility, and assertion mismatches.",
+  "topExceptionType" : "TimeoutException",
+  "topCategory" : "SYNCHRONIZATION_ISSUE",
+  "recommendations" : [ {
+    "category" : "LOCATOR_ISSUE",
+    "rootCause" : "Locator is either changed, dynamic, or not available on page.",
+    "suggestedFix" : "Use stable locators like data-testid or improve XPath/CSS strategy.",
+    "confidence" : 0.91,
+    "autoFixSafe" : true,
+    "riskLevel" : "LOW"
+  }, {
+    "category" : "SYNCHRONIZATION_ISSUE",
+    "rootCause" : "Element is not ready before action is performed.",
+    "suggestedFix" : "Use explicit wait with ExpectedConditions.elementToBeClickable or visibilityOfElementLocated.",
+    "confidence" : 0.94,
+    "autoFixSafe" : true,
+    "riskLevel" : "LOW"
+  }, {
+    "category" : "DOM_REFRESH_ISSUE",
+    "rootCause" : "Element reference became stale after DOM update.",
+    "suggestedFix" : "Re-locate element before performing action and avoid storing WebElement for long duration.",
+    "confidence" : 0.89,
+    "autoFixSafe" : true,
+    "riskLevel" : "MEDIUM"
+  }, {
+    "category" : "CLICK_INTERCEPTION_ISSUE",
+    "rootCause" : "Another element like popup, loader, or overlay is blocking the click.",
+    "suggestedFix" : "Wait for overlay to disappear before clicking or scroll element into view.",
+    "confidence" : 0.86,
+    "autoFixSafe" : true,
+    "riskLevel" : "MEDIUM"
+  }, {
+    "category" : "BROWSER_DRIVER_COMPATIBILITY",
+    "rootCause" : "Browser and driver versions are incompatible.",
+    "suggestedFix" : "Use WebDriverManager or update browser/driver versions in Jenkins agents.",
+    "confidence" : 0.92,
+    "autoFixSafe" : false,
+    "riskLevel" : "HIGH"
+  } ]
+}

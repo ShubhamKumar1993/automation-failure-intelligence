@@ -1,0 +1,66 @@
+{
+  "summary" : {
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  },
+  "topFailedTests" : [ {
+    "testName" : null,
+    "className" : "awesomecucumber.runners.MyTestNGRunnerTest",
+    "methodName" : "runScenario",
+    "exceptionType" : "TimeoutException",
+    "category" : "SYNCHRONIZATION_ISSUE",
+    "confidence" : 0.95,
+    "timestamp" : "2026-06-07T14:47:48.810892"
+  } ],
+  "historicalTrend" : [ {
+    "runName" : "2026-06-07_14-26-37",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  }, {
+    "runName" : "2026-06-07_14-47-10",
+    "totalFailures" : 1,
+    "exceptionCount" : {
+      "TimeoutException" : 1
+    },
+    "categoryCount" : {
+      "SYNCHRONIZATION_ISSUE" : 1
+    }
+  } ],
+  "aiAnalysis" : {
+    "overallRootCause" : "The test failed due to a synchronization issue where the WebDriver was unable to locate and interact with the 'billing_first_name' element within the specified timeout period.",
+    "topExceptionType" : "TimeoutException",
+    "topCategory" : "SYNCHRONIZATION_ISSUE",
+    "recommendations" : [ {
+      "category" : "LOCATOR_ISSUE",
+      "rootCause" : "The CSS selector '#billing_first_name' did not match any elements on the page.",
+      "suggestedFix" : "Verify the correctness of the CSS selector. Ensure that the element is present and correctly identified by its attributes or class names.",
+      "confidence" : 0.95,
+      "autoFixSafe" : false,
+      "riskLevel" : "MEDIUM"
+    }, {
+      "category" : "TIMEOUT_CONFIGURATION",
+      "rootCause" : "The timeout duration (15 seconds) might be too short for the element to appear on the page.",
+      "suggestedFix" : "Increase the timeout duration or implement a more robust wait strategy that waits for multiple conditions before timing out.",
+      "confidence" : 0.85,
+      "autoFixSafe" : true,
+      "riskLevel" : "LOW"
+    }, {
+      "category" : "PAGE_LOAD_ISSUE",
+      "rootCause" : "The page might not have fully loaded when the test attempted to interact with the element.",
+      "suggestedFix" : "Ensure that the page has fully loaded before attempting to interact with elements. Consider using explicit waits for specific conditions like the presence of an element or the visibility of another element that indicates the page is ready.",
+      "confidence" : 0.9,
+      "autoFixSafe" : true,
+      "riskLevel" : "MEDIUM"
+    } ]
+  }
+}

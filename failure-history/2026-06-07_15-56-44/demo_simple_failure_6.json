@@ -1,0 +1,16 @@
+{
+  "testName" : "BrowserTest",
+  "className" : "demo.tests.BrowserTest",
+  "methodName" : "launchBrowser",
+  "exceptionType" : "SessionNotCreatedException",
+  "exceptionMessage" : "Demo SessionNotCreatedException generated for dashboard presentation.",
+  "stackTrace" : "Demo stack trace for SessionNotCreatedException",
+  "browser" : "chrome",
+  "environment" : "stage",
+  "reportPath" : "demo-extent-report.html",
+  "screenshotPath" : "demo-screenshot.png",
+  "timestamp" : "2026-06-07T15:56:58.663061",
+  "category" : "BROWSER_DRIVER_COMPATIBILITY",
+  "confidence" : 0.9,
+  "classificationSource" : "DEMO_RULE_ENGINE"
+}

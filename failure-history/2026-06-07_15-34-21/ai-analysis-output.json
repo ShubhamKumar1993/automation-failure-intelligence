@@ -1,0 +1,31 @@
+{
+  "overallRootCause": "The target window was already closed when the automation attempt to interact with it.",
+  "topExceptionType": "NoSuchWindowException",
+  "topCategory": "UNKNOWN",
+  "recommendations": [
+    {
+      "category": "Session Management",
+      "rootCause": "The session might have been terminated unexpectedly before the test could complete its execution.",
+      "suggestedFix": "Ensure that the session is properly managed throughout the test. Consider implementing retry logic or handling session timeouts gracefully.",
+      "confidence": 0.8,
+      "autoFixSafe": false,
+      "riskLevel": "MEDIUM"
+    },
+    {
+      "category": "Element Locators",
+      "rootCause": "The element locator might be incorrect or the element might not be present when the test attempts to interact with it.",
+      "suggestedFix": "Verify the correctness of the element locators and ensure that the elements are present before attempting to interact with them. Consider using explicit waits to wait for elements to be clickable or visible.",
+      "confidence": 0.7,
+      "autoFixSafe": false,
+      "riskLevel": "MEDIUM"
+    },
+    {
+      "category": "Browser Stability",
+      "rootCause": "The browser might have become unstable, leading to the session being terminated unexpectedly.",
+      "suggestedFix": "Ensure that the browser is stable and not crashing. Consider updating the browser and ChromeDriver to the latest versions. Also, check for any known issues with the browser or ChromeDriver version being used.",
+      "confidence": 0.6,
+      "autoFixSafe": false,
+      "riskLevel": "MEDIUM"
+    }
+  ]
+}

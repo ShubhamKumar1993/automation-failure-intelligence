@@ -1,0 +1,16 @@
+{
+  "testName" : "PaymentTest",
+  "className" : "demo.tests.PaymentTest",
+  "methodName" : "verifyPaymentTotal",
+  "exceptionType" : "AssertionError",
+  "exceptionMessage" : "Demo failure generated for dashboard presentation.",
+  "stackTrace" : "Demo stack trace for AssertionError",
+  "browser" : "chrome",
+  "environment" : "stage",
+  "reportPath" : "demo-report.html",
+  "screenshotPath" : "demo-screenshot.png",
+  "timestamp" : "2026-06-04_15-45-00",
+  "category" : "ASSERTION_OR_TEST_DATA_ISSUE",
+  "confidence" : 0.9,
+  "classificationSource" : "DEMO_RULE_ENGINE"
+}
