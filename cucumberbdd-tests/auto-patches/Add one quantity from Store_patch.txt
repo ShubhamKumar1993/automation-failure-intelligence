@@ -1,0 +1,30 @@
+Auto Generated Patch Suggestion
+
+Test Name:
+Add one quantity from Store
+
+Class Name:
+CucumberScenario
+
+File Path:
+UNKNOWN_FILE_PATH
+
+Method Name:
+Add one quantity from Store
+
+Exception:
+TimeoutException
+
+Suggested Fix:
+Issue: TimeoutException
+
+Recommended Fix:
+Increase wait timeout and verify page load condition.
+
+Example:
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
+
+
+Note:
+This is safe-mode patch generation.
+Review manually before applying to source code.

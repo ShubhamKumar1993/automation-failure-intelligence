@@ -1,0 +1,9 @@
+{
+  "totalFailures" : 1,
+  "exceptionCount" : {
+    "TimeoutException" : 1
+  },
+  "categoryCount" : {
+    "SYNCHRONIZATION_ISSUE" : 1
+  }
+}
